@@ -15,7 +15,10 @@ This repository contains Terraform code to deploy a secure, multi-tier network a
 - **IaC Tool:** Terraform
 - **OS:** Debian 11
 - **Services:** Compute Engine, VPC Network, Cloud Firewall, IAP.
-- 
+- ## Architecture Diagram
+
+![GCP VPC Peering Architecture](screenshots/gcp_vpc_peering_architecture_24.png)
+
 ##  Connectivity Test
 The infrastructure was validated by performing a **Ping (ICMP)** test from the Frontend Instance to the Backend Instance's private IP. The successful response confirms the Peering and Firewall configurations are functioning correctly.
 
